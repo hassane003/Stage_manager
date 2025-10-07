@@ -1,0 +1,32 @@
+﻿# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Node
+node_modules/
+dist/
+.build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Java / Gradle / Maven
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+.gradle/
+.mvn/
+
+# Others
+.env.*
+*.sqlite*
+*.db
